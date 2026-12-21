@@ -76,7 +76,7 @@ translate russian main_83341c29:
 translate russian main_e818abfc:
 
     # s "Using my powers, I can change your perception of the room."
-    s "Мои силы позволяют мне менять саму реальность этой комнаты."
+    s "Мои силы позволяют мне менять восприятие этой комнаты."
 
 # game/script.rpy:98
 translate russian main_54879902:
@@ -88,7 +88,7 @@ translate russian main_54879902:
 translate russian main_0c293bd8:
 
     # s "Here we are!"
-    s "Вот мы и здесь"
+    s "Вот мы и здесь!"
 
 # game/script.rpy:107
 translate russian main_6bee8b44:
@@ -100,7 +100,7 @@ translate russian main_6bee8b44:
 translate russian main_0c293bd8_1:
 
     # s "Here we are!"
-    s "Вот мы и здесь"
+    s "Вот мы и здесь!"
 
 # game/script.rpy:117
 translate russian main_22ce4b22:
@@ -112,7 +112,7 @@ translate russian main_22ce4b22:
 translate russian main_0c293bd8_2:
 
     # s "Here we are!"
-    s "Вот мы и здесь"
+    s "Вот мы и здесь!"
 
 # game/script.rpy:124
 translate russian main_75818c8a:
@@ -142,7 +142,7 @@ translate russian main_05b8978e:
 translate russian test_6bee8b44:
 
     # s "This bed is so cozy! I'm glad I can finally relax with you!"
-    s "Эта кровать такая уютная! Я рад, что наконец-то могу расслабиться с тобой!"
+    s "Эта кровать такая уютная! Я рада, что наконец-то могу расслабиться с тобой!"
 
 # game/script.rpy:155
 translate russian test_22ce4b22:
@@ -190,7 +190,7 @@ translate russian random_talk_40404590:
 translate russian random_talk_7ee7d55f:
 
     # s "Mine is blue!"
-    s "Мой - синий!"
+    s "Мой — синий!"
 
 # game/script.rpy:225
 translate russian random_talk_7530ff18:
@@ -250,7 +250,7 @@ translate russian random_talk_21022645:
 translate russian random_talk_8a3a7985:
 
     # s "But you might be wondering..."
-    s "Но, возможно, ты задаешься вопросом..."
+    s "Но, возможно, ты задаёшься вопросом..."
 
 # game/script.rpy:239
 translate russian random_talk_4f3dad10:
@@ -316,7 +316,7 @@ translate russian random_talk_ae0c1202:
 translate russian random_talk_a9e6d60d:
 
     # s "What is oxygen?"
-    s "Кислород? это что такое?"
+    s "Кислород? Это что такое?"
 
 # game/script.rpy:257
 translate russian random_talk_f8704fcb:
@@ -340,7 +340,7 @@ translate russian random_talk_0157e01e:
 translate russian random_talk_b74a4565:
 
     # s "Your eyes should be focused entierly one me, there's no reason to look at anything else!"
-    s "Твой взгляд должен быть полностью сосредоточен на мне. Нет никаких причин смотреть на что-то еще!"
+    s "Твой взгляд должен быть полностью сосредоточен на мне. Нет никаких причин смотреть на что-то ещё!"
 
 # game/script.rpy:264
 translate russian random_talk_40596074:
@@ -358,7 +358,7 @@ translate russian random_talk_f9e0988b:
 translate russian random_talk_9312780b:
 
     # s "I remember telling the yama that I only used my cold steel knives on them."
-    s "Помню, я говорила яме, что использую против них только свои ножи"
+    s "Помню, я говорила яме, что использую против них только свои ножи."
 
 # game/script.rpy:269
 translate russian random_talk_8831ba60:
@@ -382,7 +382,7 @@ translate russian random_talk_4214e871:
 translate russian random_talk_a54cc49e:
 
     # s "I fought off the Watasuki sisters.."
-    s "Я отбивалась от сестер Ватацуки.."
+    s "Я отбивалась от сестер Ватацуки..."
 
 # game/script.rpy:275
 translate russian random_talk_d0e39767:
@@ -574,7 +574,7 @@ translate russian random_talk_cbd5d8f4:
 translate russian random_talk_57d4d7d2:
 
     # s "I'm not sure how I got it, though..."
-    s "Впрочем, я не знаю, как получила его" 
+    s "Впрочем, я не знаю, как получила его..."
 
 # game/script.rpy:329
 translate russian random_talk_b9fe24b4:
@@ -628,7 +628,7 @@ translate russian random_talk_50e9357c:
 translate russian random_talk_ae767f4a:
 
     # s "It's you, of course~!"
-    s "Ты конечно!"
+    s "Ты, конечно!"
 
 # game/script.rpy:344
 translate russian random_talk_575ec0bc:
@@ -682,13 +682,13 @@ translate russian random_talk_79e300da:
 translate russian random_talk_1926226f:
 
     # s "My name is Sakuya, it's KNIVE to meet you!"
-    s "Меня зовут Сакуя, очень приятно познакомиться!"
+    s "Меня зовут Сакуя, мне то-НОЖЕ очень приятно познакомиться!"
 
 # game/script.rpy:357
 translate russian random_talk_05db74dd:
 
     # s "How was that? Haha."
-    s "да, каламбур утерян в ходе перевода."
+    s "Ну как? Ха-ха."
 
 # game/script.rpy:360
 translate russian random_talk_3174b00e:
@@ -724,13 +724,13 @@ translate russian random_talk_2686d00d:
 translate russian random_talk_9836c51e:
 
     # s "She snuck into the library one time, but I didn't tell patchouli where she was."
-    s "Однажды она тайком пробралась в библиотеку, но я не сказал Пачули, где она находится."
+    s "Однажды она тайком пробралась в библиотеку, но я не сказала Пачули, где она находится."
 
 # game/script.rpy:368
 translate russian random_talk_08a169d1:
 
     # s "I just said there was a rat and she went away!"
-    s "Я просто сказал, что там крыса, и она ушла!"
+    s "Я просто сказала, что там крыса, и она ушла!"
 
 # game/script.rpy:369
 translate russian random_talk_13d51ee1:
@@ -934,7 +934,7 @@ translate russian random_talk_560d7473:
 translate russian random_talk_657e370e:
 
     # s "I'm sure it was all in good fun though."
-    s "Впрочем, я уверен, что всё это было просто ради веселья."
+    s "Впрочем, я уверена, что всё это было просто ради веселья."
 
 # game/script.rpy:419
 translate russian random_talk_e1554201_2:
@@ -994,7 +994,7 @@ translate russian random_talk_5cb4e16d:
 translate russian random_talk_05256ef5:
 
     # s "I'm not entierly sure about the details, but I think it had something to do with the lunarians on the real moon."
-    s "Я не совсем уверен насчет деталей, но, кажется, это было как-то связано с лунариями на настоящей Луне."
+    s "Я не совсем уверена насчёт деталей, но, кажется, это было как-то связано с лунариями на настоящей Луне."
 
 # game/script.rpy:431
 translate russian random_talk_81a0c62a:
@@ -1006,7 +1006,7 @@ translate russian random_talk_81a0c62a:
 translate russian random_talk_7c5b297f:
 
     # s "Of course, I had some help, but I like to think I was a vital part in resolving that incident! Hehe."
-    s "Конечно, мне немного помогли, но мне хочется думать, что я сыграл ключевую роль в разрешении того инцидента! Хехе."
+    s "Конечно, мне немного помогли, но мне хочется думать, что я сыграла ключевую роль в разрешении того инцидента! Хехе."
 
 # game/script.rpy:435
 translate russian random_talk_3852b75b:
@@ -1042,7 +1042,7 @@ translate russian random_talk_da17b6be:
 translate russian random_talk_6c8c035e:
 
     # s "I hoped she was joking, but regardless, I remember firmly saying \"You better give those children back.\""
-    s "Я надеялась, что она шутит, но в любом случае помню, как твердо сказала \"Тебе лучше вернуть этих детей».\""
+    s "Я надеялась, что она шутит, но в любом случае помню, как твёрдо сказала \"Тебе лучше вернуть этих детей\"."
 
 # game/script.rpy:441
 translate russian random_talk_0aa3f1f5:
@@ -1072,7 +1072,7 @@ translate russian random_talk_1dac961f:
 translate russian random_talk_edbba9b6:
 
     # s "Nazrin came up, and I automatically rated her danmaku a low score, simply because she was a rat!"
-    s "Появилась Назрин, и я машинально поставил её данмаку низкую оценку — просто потому, что она крыса!"
+    s "Появилась Назрин, и я машинально поставила её данмаку низкую оценку — просто потому, что она крыса!"
 
 # game/script.rpy:448
 translate russian random_talk_b7a0b4aa:
@@ -1102,7 +1102,7 @@ translate russian random_talk_9e6e2db4:
 translate russian random_talk_c057e27d:
 
     # s "I set out to investiage it, and clashed with a bunch of Youkai, as well as Reimu and Marisa."
-    s "Я решила разобраться в этом и столкнулся с группой ёкаев, а также с Рейму и Марисой."
+    s "Я решила разобраться в этом и столкнулась с группой ёкаев, а также с Рейму и Марисой."
 
 # game/script.rpy:455
 translate russian random_talk_43a21844:
@@ -1132,7 +1132,7 @@ translate russian random_talk_cad876b9:
 translate russian random_talk_79b163b4:
 
     # s "I was too cold hearted to humans, and I shouldn't be that way."
-    s "Я была слишком бессердечна к людям, а не следовало бы такой быть."
+    s "Я была слишком бессердечна к людям, а мне не следовало быть такой."
 
 # game/script.rpy:460
 translate russian random_talk_5fae9655:
@@ -1144,7 +1144,7 @@ translate russian random_talk_5fae9655:
 translate russian random_talk_3b7636da:
 
     # s "...I love you!"
-    s "...Я люблю тебя"
+    s "...Я люблю тебя!"
 
 # game/script.rpy:464
 translate russian random_talk_bb009a7d:
@@ -1174,7 +1174,7 @@ translate russian random_talk_972e58d8:
 translate russian random_talk_f457c21e:
 
     # s "Now where did you get such a silly idea? Hehe."
-    s "И где ты взял такую ​​глупую мысль? Хах."
+    s "И где ты взял такую ​​глупую мысль? Хехе."
 
 # game/script.rpy:475
 translate russian random_talk_3f080cf1:
@@ -1264,7 +1264,7 @@ translate russian random_talk_70b72761:
 translate russian random_talk_6bcdc00b:
 
     # s "I promise."
-    s "я обещаю"
+    s "Я обещаю."
 
 # game/script.rpy:502
 translate russian random_talk_604b2422:
