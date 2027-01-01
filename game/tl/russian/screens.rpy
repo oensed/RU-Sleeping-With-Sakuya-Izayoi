@@ -48,31 +48,31 @@ translate russian strings:
 
     # game/screens.rpy:855
     old "{i}{size=32}(You can click the bold text to be linked to their respective page){/size}{/i}"
-    new ""
+    new "{i}{size=32}(Вы можете нажать на жирный текст, чтобы перейти на соответствующую страницу){/size}{/i}"
 
     # game/screens.rpy:861
     old "Story & Writing - {a=https://twitter.com/sigyaad}Sigyaad{/a}"
-    new ""
+    new "Сюжет и текст - {a=https://twitter.com/sigyaad}Sigyaad{/a}"
 
     # game/screens.rpy:863
     old "Artist - {a=https://twitter.com/Rr001C}CRR001{/a}"
-    new ""
+    new "Художник - {a=https://twitter.com/Rr001C}CRR001{/a}"
 
     # game/screens.rpy:865
     old "Programming Help - {a=https://www.youtube.com/c/AlfredPros/about}AlfredPros{/a}"
-    new ""
+    new "Программирование - {a=https://www.youtube.com/c/AlfredPros/about}AlfredPros{/a}"
 
     # game/screens.rpy:870
     old "Song 1 - {a=https://dova-s.jp/bgm/play14618.html}\"Wind, falling down flower written by Kamaboko Sachiko\"{/a}"
-    new ""
+    new "Песня 1 - {a=https://dova-s.jp/bgm/play14618.html}\"Wind, falling down flower написанная Камабоко Сачико\"{/a}"
 
     # game/screens.rpy:872
     old "Song 2 - {a=https://www.youtube.com/watch?v=2kWuQz9sdfI}\"Mountain Hare\"{/a}"
-    new ""
+    new "Песня 2 - {a=https://www.youtube.com/watch?v=2kWuQz9sdfI}\"Mountain Hare\"{/a}"
 
     # game/screens.rpy:878
     old "Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
-    new ""
+    new "Сделано с помощью {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
 
     # game/screens.rpy:929
     old "Page {}"
